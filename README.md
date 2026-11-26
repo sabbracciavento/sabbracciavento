@@ -27,6 +27,7 @@ identidad aplicada, arquitectura, contenido, accesibilidad, SEO y deploy en prod
 | **En vivo** | [tepostulo.com.ar](https://tepostulo.com.ar) |
 | **Código** | [sabbracciavento/te-postulo](https://github.com/sabbracciavento/te-postulo) |
 | **Stack** | Next.js 16 · React · TypeScript · Tailwind CSS v4 · Vercel |
+| **Rendimiento** | Lighthouse en producción: 98 · 100 · 100 · 100 en celular y 100 en todo en escritorio |
 | **Lo técnico** | composiciones distintas por pantalla (compu y celular), sistema de diseño con tokens, accesibilidad WCAG AA, SEO con datos estructurados, Open Graph generada en el servidor, fuentes propias optimizadas |
 
 <p align="left"><img src="assets/tepostulo-celular.png" alt="TePostulo en el celular" width="260"></p>
