@@ -13,9 +13,9 @@ en redes EVM.
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0F172A?style=flat-square&logo=tailwindcss&logoColor=38BDF8)
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Ethereum · EVM](https://img.shields.io/badge/Ethereum_·_EVM-3C3C3D?style=flat-square&logo=ethereum&logoColor=white)
-![NFTs](https://img.shields.io/badge/NFTs-4268F5?style=flat-square)
-![Web3](https://img.shields.io/badge/Web3-7C5CFF?style=flat-square&logo=web3dotjs&logoColor=white)
+![Ethereum · EVM](assets/badges/evm.svg)
+![NFTs](assets/badges/nfts.svg)
+![Web3](assets/badges/web3.svg)
 
 ---
 
